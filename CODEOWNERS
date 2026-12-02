@@ -1,0 +1,7 @@
+# Core functionality - changes here should be rare!
+/src/app.py                   @varshini-v24
+/src/backend/database.py      @varshini-v24
+/src/backend/routers/auth.py  @varshini-v24
+
+# The frontend will need refactored soon to be more object oriented.
+/src/static/   @varshini-v24
